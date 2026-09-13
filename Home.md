@@ -1,0 +1,40 @@
+# 屏译使用手册 / Screen Translator User Guide
+
+按你想完成的操作查找使用方法。内容会逐步补充。
+
+Find instructions for what you want to do. More guides will be added over time.
+
+## 翻译 / Translation
+
+- 如何翻译整个屏幕 / How to translate the entire screen
+- 如何框选翻译 / How to translate a selected area
+- 如何使用停稳翻译 / How to translate when the screen stops changing
+- 如何翻译输入框中的文字 / How to translate text in an input field
+- 如何使用离线翻译 / How to translate offline
+- 如何配置云端翻译 / How to set up cloud translation
+
+## 文字识别与提取 / Text Recognition and Extraction
+
+- 如何只提取文字，不进行翻译 / How to extract text without translating it
+- 如何选择 OCR 引擎 / How to choose an OCR engine
+- 如何为不同语言设置自动识别方式 / How to configure automatic OCR for different languages
+
+## 截屏区域 / Capture Area
+
+
+
+## 译文显示与朗读 / Translation Display and Read Aloud
+
+
+
+## 翻译库 / Translation Library
+
+- 如何添加术语 / How to add glossary entries
+- 如何修改让翻译固定产出 / How to use translation memory
+- 如何保留文本不进行翻译 / How to keep specific text untranslated
+
+## 常见问题 / Frequently Asked Questions
+
+- 模型下载失败怎么办？ / What if a model download fails?
+- 为什么没有识别到文字？ / Why is no text recognized?
+- 为什么无法朗读？ / Why does read aloud not work?
