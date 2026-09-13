@@ -15,7 +15,7 @@ Find instructions for what you want to do. More guides will be added over time.
 
 ## 文字识别与提取 / Text Recognition and Extraction
 
-- 如何只提取文字，不进行翻译 / How to extract text without translating it
+- [如何只提取文字，不进行翻译 / How to extract text without translating it](https://github.com/ciddwd/overlay-translator/wiki/%E6%96%87%E5%AD%97%E6%8F%90%E5%8F%96-Text-Extraction)
 - 如何选择 OCR 引擎 / How to choose an OCR engine
 - 如何为不同语言设置自动识别方式 / How to configure automatic OCR for different languages
 
