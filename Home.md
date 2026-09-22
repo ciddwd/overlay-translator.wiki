@@ -12,12 +12,15 @@ Find instructions for what you want to do. More guides will be added over time.
 - 如何翻译输入框中的文字 / How to translate text in an input field
 - 如何使用离线翻译 / How to translate offline
 - 如何配置云端翻译 / How to set up cloud translation
+- 如何选择适合自己的 OCR 引擎 / How to choose the right OCR engine
+- 如何选择适合自己的翻译引擎 / How to choose the right translation engine
 
 ## 文字识别与提取 / Text Recognition and Extraction
 
 - [如何只提取文字，不进行翻译 / How to extract text without translating it](https://github.com/ciddwd/overlay-translator/wiki/%E6%96%87%E5%AD%97%E6%8F%90%E5%8F%96-Text-Extraction)
 - 如何选择 OCR 引擎 / How to choose an OCR engine
 - 如何为不同语言设置自动识别方式 / How to configure automatic OCR for different languages
+- 如何选择本机、云端或自建服务 / How to choose between on-device, cloud, and self-hosted services
 
 ## 截屏区域 / Capture Area
 
@@ -35,6 +38,6 @@ Find instructions for what you want to do. More guides will be added over time.
 
 ## 常见问题 / Frequently Asked Questions
 
-- 模型下载失败怎么办？ / What if a model download fails?
+- [模型下载失败怎么办？ / What if a model download fails?](https://github.com/ciddwd/overlay-translator/wiki/%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD%E5%A4%B1%E8%B4%A5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F---What-if-a-model-download-fails%3F)
 - 为什么没有识别到文字？ / Why is no text recognized?
 - 为什么无法朗读？ / Why does read aloud not work?
