@@ -12,7 +12,7 @@ Turn on “Extract text only” when you want to recognize text without translat
 3. 启动截屏服务，切换到「划词翻译」。
 4. 点击悬浮球，框选需要提取的文字。
 5. 如果开启了「精确调整」，调整选框后点击「提取文字」；关闭时，松手后直接识别。
-
+<!-- -->
 1. Open Translation Settings and find Selected-Area Translation.
 2. Turn on “Extract text only” and tap Save.
 3. Start the capture service and switch to Selected-Area Translation.
