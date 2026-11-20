@@ -40,5 +40,6 @@ Find instructions for what you want to do. More guides will be added over time.
 
 - [模型下载失败怎么办？ / What if a model download fails?](https://github.com/ciddwd/overlay-translator/wiki/%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD%E5%A4%B1%E8%B4%A5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F---What-if-a-model-download-fails%3F)
 - [荣耀手机自适应译文偏离原文位置怎么办？ / Why is adaptive translated text misaligned on HONOR phones?](https://github.com/ciddwd/overlay-translator/wiki/%E8%8D%A3%E8%80%80%E8%AF%91%E6%96%87%E5%81%8F%E7%A7%BB---HONOR-Translation-Misalignment)
+- [蓝框如何去除？ / How do I hide the blue frame?](https://github.com/ciddwd/overlay-translator/wiki/%E9%9A%90%E8%97%8F%E8%93%9D%E6%A1%86-Hide-the-Blue-Frame)
 - 为什么没有识别到文字？ / Why is no text recognized?
 - 为什么无法朗读？ / Why does read aloud not work?
