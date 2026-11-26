@@ -43,4 +43,5 @@ Find instructions for what you want to do. More guides will be added over time.
 - [蓝框如何去除？ / How do I hide the blue frame?](https://github.com/ciddwd/overlay-translator/wiki/%E9%9A%90%E8%97%8F%E8%93%9D%E6%A1%86-Hide-the-Blue-Frame)
 - [为什么一句话会被拆开翻译？ / Why is a single sentence translated in separate pieces?](https://github.com/ciddwd/overlay-translator/wiki/%E8%AF%91%E6%96%87%E8%A2%AB%E6%8B%86%E5%BC%80-Fragmented-Translations)
 - [未识别到文字怎么办？ / What should I do if no text is detected?](https://github.com/ciddwd/overlay-translator/wiki/%E6%9C%AA%E8%AF%86%E5%88%AB%E5%88%B0%E6%96%87%E5%AD%97-No-Text-Detected)
+- [悬浮球操作没有反应怎么办？ / What if the floating ball doesn’t respond?](https://github.com/ciddwd/overlay-translator/wiki/%E6%82%AC%E6%B5%AE%E7%90%83%E6%93%8D%E4%BD%9C%E6%97%A0%E5%8F%8D%E5%BA%94-Floating-Ball-Not-Responding)
 - 为什么无法朗读？ / Why does read aloud not work?
