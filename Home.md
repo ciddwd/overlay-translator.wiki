@@ -32,7 +32,7 @@ Find instructions for what you want to do. More guides will be added over time.
 
 ## 翻译库 / Translation Library
 
-- 如何添加术语 / How to add glossary entries
+- [如何添加术语 / How to add glossary entries](https://github.com/ciddwd/overlay-translator/wiki/%E6%B7%BB%E5%8A%A0%E6%9C%AF%E8%AF%AD-Add-Glossary-Entries)
 - 如何修改让翻译固定产出 / How to use translation memory
 - 如何保留文本不进行翻译 / How to keep specific text untranslated
 
