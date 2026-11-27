@@ -44,4 +44,4 @@ Find instructions for what you want to do. More guides will be added over time.
 - [为什么一句话会被拆开翻译？ / Why is a single sentence translated in separate pieces?](https://github.com/ciddwd/overlay-translator/wiki/%E8%AF%91%E6%96%87%E8%A2%AB%E6%8B%86%E5%BC%80-Fragmented-Translations)
 - [未识别到文字怎么办？ / What should I do if no text is detected?](https://github.com/ciddwd/overlay-translator/wiki/%E6%9C%AA%E8%AF%86%E5%88%AB%E5%88%B0%E6%96%87%E5%AD%97-No-Text-Detected)
 - [悬浮球操作没有反应怎么办？ / What if the floating ball doesn’t respond?](https://github.com/ciddwd/overlay-translator/wiki/%E6%82%AC%E6%B5%AE%E7%90%83%E6%93%8D%E4%BD%9C%E6%97%A0%E5%8F%8D%E5%BA%94-Floating-Ball-Not-Responding)
-- 为什么无法朗读？ / Why does read aloud not work?
+- [无法朗读怎么办？ / What should I do if read aloud doesn’t work?](https://github.com/ciddwd/overlay-translator/wiki/%E7%B3%BB%E7%BB%9F%E6%9C%97%E8%AF%BB%E5%88%9D%E5%A7%8B%E5%8C%96%E5%A4%B1%E8%B4%A5-System-TTS-Initialization-Failure)
